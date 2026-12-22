@@ -11,6 +11,12 @@ This project studies how an embedded intrusion detector can retain the semantics
 
 The primary result is a deployment study of release-level semantic consistency. Physical supply-loss recovery was subsequently measured with the bounds described below; the study does not establish a new state-of-the-art detector or production security certification.
 
+## Research article
+
+Shaikhanova et al. [Preserving Detector Semantics in TinyML Updates: Pipeline Contracts and the Limits of Compatible Export](https://doi.org/10.3390/make8110368). *Machine Learning and Knowledge Extraction* (2026).
+
+The article identifies [revision057 at commit 46e9809](https://github.com/KuznetsovKarazin/ids-update-lab/tree/46e98098180ba361801584e976d3f2c840f3c3fe/revision057) as the entry point for reproducing its results.
+
 ## Public code, primary evidence and second-round validation — 1 November 2026
 
 Start with **[the completed second-round results](revision057/README.md)** and **[REPRODUCTION056.md](docs/REPRODUCTION056.md)**. It maps the article's
@@ -243,6 +249,26 @@ Historical MCU timing describes the instrumented ESP-IDF build at `-Og`; H4 adds
 Energy results are secondary, paced-USB scenario estimates from an independently uncalibrated FNB58. The record includes alignment repair and sensitivity analyses. This supports comparison of the recorded workloads, not an absolute metrological or battery-life claim.
 
 ## Citation, funding, and licensing
+
+<details>
+<summary>Cite the article (BibTeX)</summary>
+
+```bibtex
+@article{shaikhanova2026updates,
+  author  = {Shaikhanova, Aigul and Kuznetsov, Oleksandr and Atanbayev, Yernat and Turguldinov,
+             Ruslan and Kapsatarov, Timur and Tokkuliyeva, Aizhan},
+  title   = {{Preserving Detector Semantics in TinyML Updates: Pipeline Contracts and the Limits
+             of Compatible Export}},
+  journal = {Machine Learning and Knowledge Extraction},
+  year    = {2026},
+  volume  = {8},
+  number  = {11},
+  pages   = {368},
+  doi     = {10.3390/make8110368}
+}
+```
+
+</details>
 
 Cite the original software as a work by Oleksandr Kuznetsov. Identify the exact public Git commit and artifact-manifest hashes used; `CITATION.cff` retains the historical release-candidate metadata. Cite the associated article with its six-author list separately. Retain its Git tag/commit and file manifest when reproducing results. The artifact DOI and journal article DOI identify different objects.
 
